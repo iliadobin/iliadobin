@@ -55,6 +55,14 @@ Currently exploring the intersection of machine learning and quantitative financ
 ### 📫 Let's Connect!
 
 Feel free to reach out via issues or pull requests on this profile. Add your preferred contact links here.
+<p align="left">
+  <a href="https://t.me/iliadobin">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+  </a>
+  <a href="mailto:ilia.dobin.work@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+</p>
 
 ---
 
