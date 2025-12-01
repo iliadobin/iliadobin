@@ -17,6 +17,12 @@ Currently exploring the intersection of machine learning and quantitative financ
 ### 📚 Academic Projects and Lab Works (HSE)
 
 #### 🧠 NLP
+| Project | Description | Technologies | Status |
+|---------|-------------|--------------|---------|
+| **[Law Links Extractor](https://github.com/iliadobin/law-links-extractor)** | FastAPI service for extracting law links from different textes using hard regexes | FastAPI, pymorphy | ✅ Complete  |
+| **[LLM Policy Generator](https://github.com/iliadobin/ml-econ-project)** | Streamlit app where you can get advices from LLM to reach target life expectancy uplift for your country | Streamlit, DeepSeek API, XGBoost | ✅ Complete  |
+
+
 
 #### 📊 Financial & Trading
 | Project | Description | Technologies | Status |
@@ -24,6 +30,11 @@ Currently exploring the intersection of machine learning and quantitative financ
 | **[Volatility Research Framework](https://github.com/iliadobin/BTC-Volatility)** | This framework is designed to compare volatility forecasts for Bitcoin obtained using modified HAR-RV models. | statsmodels, scikit-learn, pandas | ✅ Complete  |
 | **[Black-Scholes Pricing](https://github.com/aeshef/bRECs)** | This work develops and tests methods for estimating Black–Scholes parameters and pricing American options using simulation and regression-based numerical techniques | scikit-learn,scipy | ✅ Complete  |
 
+#### 📈 DL
+| Lab work | Description | Technologies | Status |
+|---------|-------------|--------------|---------|
+| **[custom mlp](https://github.com/iliadobin/lab_works/tree/main/DL/mlp)** | Custom torch implementations of FCN with different criteriors, activations, BatchNorm, Dropout | pytorch| ✅ Complete |
+| **[CNN](https://github.com/iliadobin/lab_works/blob/main/DL/cnn.ipynb)** | CIFAR10 classification with CNNs | pytorch, torchvision| ✅ Complete |
 #### 📈 ML
 | Lab work | Description | Technologies | Status |
 |---------|-------------|--------------|---------|
