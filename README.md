@@ -16,6 +16,8 @@ Currently exploring the intersection of machine learning and quantitative financ
 
 ### 📚 Academic Projects and Lab Works (HSE)
 
+#### 🧠 NLP
+
 #### 📊 Financial & Trading
 | Project | Description | Technologies | Status |
 |---------|-------------|--------------|---------|
